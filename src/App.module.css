@@ -1,0 +1,64 @@
+.controls {
+  position: fixed;
+  top: 32px;
+  left: 32px;
+  width: 200px;
+  padding: 8px;
+  background: rgba(0, 0, 0, 0.2);
+}
+
+.stats {
+  display: grid;
+  grid-template-columns: 1fr auto;
+  align-items: start end;
+  font-variant-numeric: tabular-nums;
+}
+
+.actions {
+  width: 100%;
+  display: flex;
+  margin-top: 12px;
+  gap: 4px;
+}
+
+.actions > button {
+  flex: 1;
+  appearance: none;
+  padding: 8px 12px;
+  background: white;
+  border: 1px solid black;
+  border-radius: 4px;
+}
+
+.inputContainer {
+  position: fixed;
+  transform: translate(-50%, -50%);
+}
+
+.input {
+  padding: 8px 12px;
+}
+
+.inputError {
+  animation: shake;
+  background: #fca9a9;
+  animation: shake 0.2s;
+}
+
+@keyframes shake {
+  0% {
+    transform: translateX(0);
+  }
+  25% {
+    transform: translateX(5px);
+  }
+  50% {
+    transform: translateX(-5px);
+  }
+  75% {
+    transform: translateX(5px);
+  }
+  100% {
+    transform: translateX(0);
+  }
+}
